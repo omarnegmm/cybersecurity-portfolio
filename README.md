@@ -1,10 +1,13 @@
 # 🛡️ Omar Negm: Cybersecurity Portfolio
 
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@OmarNegm-j3f)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-negm-89a2952b5)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:onegm375@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/omarnegmm)
 
 This portfolio collects my hands-on work in **security operations**, **SIEM monitoring**, **incident response** and **vulnerability assessment**. Everything here was built and tested in isolated lab environments.
+
+I'm also a **programming instructor** at **The Digital Twin**, and I explain cryptography on my [YouTube channel](https://www.youtube.com/@OmarNegm-j3f).
 
 ---
 
